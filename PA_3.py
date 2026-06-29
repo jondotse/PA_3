@@ -18,12 +18,12 @@ for i in range(10):
     die0.roll_die()
 
    
-print("Rolling the 10 sided die 10 times")
+print("\nRolling the 10 sided die 10 times")
 for i in range(10):
    die1.roll_die()
 
-   
 
-print("Rolling the 20 sided die 10 times")
+
+print("\nRolling the 20 sided die 10 times")
 for i in range(10):
   die2.roll_die()
