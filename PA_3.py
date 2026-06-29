@@ -13,7 +13,17 @@ die0 = Die()
 die1 = Die(10)
 die2 = Die(20)
 
+print("Rolling the six sided die 10 times")
 for i in range(10):
-   die0.roll_die()
+    die0.roll_die()
 
+   
+print("Rolling the 10 sided die 10 times")
+for i in range(10):
+   die1.roll_die()
 
+   
+
+print("Rolling the 20 sided die 10 times")
+for i in range(10):
+  die2.roll_die()
